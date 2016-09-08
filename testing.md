@@ -29,7 +29,7 @@
 
 ### push master
 Когда мы делаем push/merge в master, travis собирает bild
-и в случае успешных тестов, travis делает push в docker hub [virmir49/exness_comment](https://hub.docker.com/r/virmir49/exness_comment/)
+и в случае успешных тестов, travis делает push в docker hub [virmir49/test_comment](https://hub.docker.com/r/virmir49/test_comment/)
 
 ### push в другие ветки
 Когда мы делаем push/merge в другие ветки, travis просто гоняет тесты и проставляет статус коммиту на github  
