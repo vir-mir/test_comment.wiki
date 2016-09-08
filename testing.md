@@ -1,3 +1,5 @@
+[К оглавлению](https://github.com/vir-mir/exness_comment/blob/master/README.md)
+
 # Как работают тесты
 
 Все тесты находятся в директории (*именно в директории не в пакете python*) `tests`
