@@ -29,10 +29,10 @@ $ ip a | grep docker0
 
 И только теперь запускаем наш пакет
 ```bash
-$ docker pull virmir49/exness_comment:latest
-$ docker run -d --name exness_comment -p 0.0.0.0:80:8888 \
+$ docker pull virmir49/test_commentt:latest
+$ docker run -d --name test_comment -p 0.0.0.0:80:8888 \
 -e DB_NAME=comments -e DB_PWD=qweqweqwe -e DB_USER=postgres -e DB_HOST=postgres \
---restart=always --add-host=postgres:127.0.0.16 virmir49/exness_comment:latest
+--restart=always --add-host=postgres:127.0.0.16 virmir49/test_comment:latest
 ```
 
 
@@ -53,9 +53,9 @@ $ docker run --name pg -e POSTGRES_PASSWORD=qweqweqwe -e POSTGRES_DB=comments \
 ```
 И теперь запускаем наш контейнер с проектом и линкуем с докером
 ```bash
-$ docker pull virmir49/exness_comment:latest
-$ docker run -d --name exness_comment -p 0.0.0.0:80:8888 -e DB_NAME=comments -e DB_PWD=qweqweqwe \
+$ docker pull virmir49/test_comment:latest
+$ docker run -d --name test_comment -p 0.0.0.0:80:8888 -e DB_NAME=comments -e DB_PWD=qweqweqwe \
 -e DB_USER=postgres -e DB_HOST=postgres \
---restart=always --link pg:postgres virmir49/exness_comment:latest
+--restart=always --link pg:postgres virmir49/test_comment:latest
 ```
 
