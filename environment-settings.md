@@ -1,3 +1,4 @@
+[К оглавлению](https://github.com/vir-mir/exness_comment/blob/master/README.md)
 ## Настройки
 
 Настройки проекта расположены в файле `exness_comment/configs/settings.py`
