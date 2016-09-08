@@ -1,4 +1,4 @@
-[К оглавлению](https://github.com/vir-mir/exness_comment/blob/master/README.md)
+[К оглавлению](https://github.com/vir-mir/test_comment/blob/master/README.md)
 
 # Как работают тесты
 
