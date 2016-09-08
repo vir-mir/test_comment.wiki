@@ -1,4 +1,4 @@
-[К оглавлению](https://github.com/vir-mir/exness_comment/blob/master/README.md)
+[К оглавлению](https://github.com/vir-mir/test_comment/blob/master/README.md)
 
 # Деплой
 Будем использовать докер :smiling_imp: это модно, молодежно, быстро.
