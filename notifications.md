@@ -4,6 +4,8 @@
 
 ## Описание
 
+PUSH уведомления приходят в сокет.
+
 ```javascript
 var protocol_one = document.location.protocol == 'http:' ? 'ws' : 'wss',
     port = document.location.port,
