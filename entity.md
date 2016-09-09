@@ -24,3 +24,21 @@ GET /entities
 ```
 
 ## Создание
+
+Запрос 
+```
+POST /entities
+```
+```json
+{
+	"name": "Первая сушность124"
+}
+```
+Ответ
+
+`response http status 201`
+```json
+{
+  "entity_id": 11
+}
+```
